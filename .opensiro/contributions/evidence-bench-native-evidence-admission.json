@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "evidence-bench-native-evidence-admission",
+  "original_repository": "kstawiski/evidence-gated-scientific-agent",
+  "legacy_sources": [
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/data/assessment-candidate-batches/2026-10-23-11.json",
+    "https://github.com/opensiro/upstream-old/pull/120"
+  ],
+  "title": "Reject failed retrieval as successful evidence",
+  "work_state": "DELIVERED",
+  "next_action": "No further work while owner_control=PAUSE; third-party publication and maintenance remain separately gated",
+  "source_revision": "85b396a824dfad6ec0880cbe07d86d3e24920ae8",
+  "native_evidence": [
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/evidence-bench/retrieval-error-admission.patch"
+  ],
+  "work_branches": [],
+  "external_prs": [
+    "https://github.com/kstawiski/evidence-gated-scientific-agent/pull/9"
+  ],
+  "last_event_id": null
+}
